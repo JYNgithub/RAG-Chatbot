@@ -1,0 +1,8 @@
+*
+!.gitignore
+!app.py
+!pipeline.py
+!requirements.txt
+!vector_databases
+!data
+!README.md
